@@ -1,21 +1,35 @@
 
-# Python virtual environment
+# Python virtual environments
 .venv/
 venv/
+env/
 
-# Python cache
+# Python cache files
 __pycache__/
-*.pyc
+*.py[cod]
+*$py.class
 
 # Environment variables
 .env
-
-# Jupyter Notebook checkpoints
-.ipynb_checkpoints/
+.env.*
 
 # VS Code settings
 .vscode/
 
+# Jupyter Notebook
+.ipynb_checkpoints/
+
 # Operating system files
 .DS_Store
 Thumbs.db
+desktop.ini
+
+# Salesforce local files
+.sf/
+
+# Log files
+*.log
+
+# Temporary files
+*.tmp
+*.bak
